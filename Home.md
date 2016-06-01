@@ -10,4 +10,7 @@ I wanted to time-lapse something that was going to be too long to record with a 
 So, I wanted to use tech I already had to time-lapse something that would take several months. 
 
 ### The Solution:
-Raspberry Pi! This little computer, combined with some simple programming,
+Raspberry Pi! This little computer, combined with some simple programming, a USB webcam, a USB flashdrive, and any simple video editor, you can make the time-lapse work!
+
+### So, How can I do this??
+It's really very simple. First, you need a Pi, a MicroSD card to run the OS, and Raspbian installed on the MicroSD card. You can use [NOOBS](https://www.raspberrypi.org/help/noobs-setup/) to install [Raspbian](https://www.raspberrypi.org/downloads/raspbian/). Once Raspbian is installed, with WiFi connected, run the [RUN ME FIRST script](https://github.com/AndrewBreyen/rPiTimeLapse/blob/master/RUN-ME-FIRST.sh).
