@@ -1,0 +1,5 @@
+So you want to do the timelapse? But how? It's really very simple.
+
+1. First, you need a Pi (I used a B+, but any Pi should work, as long as it supports [Raspbian](https://en.m.wikipedia.org/wiki/Raspbian)), a MicroSD or full size SD (depending on kind of Pi) card to run the OS, and Raspbian installed on the MicroSD card. You can use [NOOBS](https://www.raspberrypi.org/help/noobs-setup/) to install [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) (easiest), or simply [install it yourself](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) (most efficient).
+2. Once Raspbian is installed, with WiFi or Ethernet connected, run the [RUN ME FIRST script](https://github.com/AndrewBreyen/rPiTimeLapse/blob/master/RUN-ME-FIRST.sh). This script installs essential packages that are needed to run the timelapse, and updates the Pi. After the [RUN ME FIRST script](https://github.com/AndrewBreyen/rPiTimeLapse/blob/master/RUN-ME-FIRST.sh) has been run, no internet is needed, unless you want push notifications for when an image has been taken.
+3. Re-Boot the Pi, and boot into Raspbian.
