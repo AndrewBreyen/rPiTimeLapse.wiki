@@ -13,4 +13,4 @@ So, I wanted to use tech I already had to time-lapse something that would take s
 Raspberry Pi! This little computer, combined with some simple programming, a USB webcam, a USB flashdrive, and any simple video editor, you can make the time-lapse work!
 
 ### So, How can I do this??
-See the [Pi Setup page](https://github.com/AndrewBreyen/rPiTimeLapse/wiki/Pi-Setup) to setup the Pi, and the run page to see how to execute it.
+See the [Pi Setup page](https://github.com/AndrewBreyen/rPiTimeLapse/wiki/Pi-Setup) to setup the Pi, and the [run page](https://github.com/AndrewBreyen/rPiTimeLapse/wiki/Execution) to see how to execute it.
