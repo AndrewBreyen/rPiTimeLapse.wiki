@@ -1,6 +1,6 @@
 1. Copy all shell scripts to the Pi's SD card
 2.  Plug in a USB flashdrive, directly to the Pi, named TLPS (it is case sensitive)
-3. With [the "RUN ME FIRST" script run](https://github.com/AndrewBreyen/rPiTimeLapse/blob/master/RUN-ME-FIRST.sh), USB webcam attatched, and connected to internet, (if push notifications are being sent or a network drive is attatched) run the userloop+notifycountdown shell script file!
+3. With [the `RUN ME FIRST script` run](https://github.com/AndrewBreyen/rPiTimeLapse/blob/master/RUN-ME-FIRST.sh), USB webcam attatched, and connected to internet, (if push notifications are being sent or a network drive is attatched) run the userloop+notifycountdown shell script file!
 4. You are good to go!
 
 **Ensure that the script is "executed in the terminal", as you want to see the output.**
