@@ -17,4 +17,5 @@ The default rPi username and password is:
 `pi/raspberry`
 1. Open the `NEWTLPS.sh` file, **but don't execute it!**
 2. You can change variables at the top. The main variable to change is "`TTTP`". You can change this to the [military time equivalent](http://jepson.richmond.edu/major-minor/forms-guides/forms/justice-timeconversionchart.pdf) of when you want the picture to take. For example, if you want the picture to take at 6 PM, you would enter "`1800`".
+
 3. Save that file. Once the file is configured, open it, and pick "Execute in Terminal"
